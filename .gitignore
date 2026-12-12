@@ -1,0 +1,15 @@
+# Папки, создаваемые PyInstaller
+build/
+dist/
+
+# Виртуальное окружение Python
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Файлы, специфичные для вашей системы
+.DS_Store
+Thumbs.db
